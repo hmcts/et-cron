@@ -78,6 +78,7 @@ job:
     CCD_SERVICEBUS_DESTINATION: ccd-case-events-{{ .Values.global.environment }}
     RESPONDENT_PORTAL_LINK: "https://et-syr.{{ .Values.global.environment }}.platform.hmcts.net/"
     CCD_SDK_DECENTRALISED_ES_INDEXER_ENABLED: false
+    CCD_SDK_QUEUE_MONITOR_ENABLED: false
   schedule: "0 0/10 * * *"
   concurrencyPolicy: Forbid
 global:
